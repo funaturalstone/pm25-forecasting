@@ -34,7 +34,7 @@ After merging and aggregating hourly data to daily: **1,569 days** (2022 to 2026
 
 ## Results
 
-- Day 1 is the most reliable horizon: **MAE 6.54 µg/m³**, 40 to 50% lower error than the persistence and climatology baselines.
+- Day 1 is the most reliable horizon: **MAE 6.54 µg/m³**.
 - Error grows about 22% by day 2 and levels off around 40% from day 4, so forecasts beyond 3 days should be read as a trend only.
 - The most important features (SHAP) are hotspot density, yesterday's PM2.5, the stagnation index and boundary layer height. Fires and weather that traps smoke matter more than anything else.
 

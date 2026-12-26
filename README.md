@@ -53,8 +53,6 @@ Average error (MAE, µg/m³) over five time-ordered folds. Lower is better:
 
 **Correction (December 2026):** the earlier version reported an MAE of 6.54 for day 1. It dropped every day without a fire and trained on 383 days only. This version keeps those days. It also reads the dates correctly in current pandas, and no longer chooses the alert threshold on the test days.
 
-The first write-up (in Thai) is in `docs/PM25_Research_Report.docx`. It is older than this version. Its comparison with simple rules (XGBoost about 40% better than "same as today") is not supported by the results above.
-
 ## How to run
 
 ```sh
@@ -74,7 +72,6 @@ notebooks/pm25_capstone.ipynb   features, models, baselines and backtest, with o
 notebooks/live_forecast.ipynb   forecast from live data (Google Earth Engine account needed)
 notebooks/collect_data.ipynb    record of the data collection, May 2026
 data/pm25_daily.csv             daily data the results come from
-docs/PM25_Research_Report.docx  first write-up (Thai)
 requirements.txt
 ```
 
